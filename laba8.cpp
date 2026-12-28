@@ -1,6 +1,9 @@
 #include <iostream>
 #include <string>
-using namespace std;
+
+using std::cout;
+using std::cin;
+using std::endl;
 
 bool isNumber(const string& word) {
 for (size_t i = 0; i < word.length(); i++)
