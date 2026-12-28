@@ -1,6 +1,9 @@
 #include <iostream>
 #include "fraction.h"
-using namespace std;
+
+using std::cout;
+using std::cin;
+using std::endl;
 
 void testArithmetic(const Fraction& a, const Fraction& b) {
 cout << "a + b = " << a + b << endl;
