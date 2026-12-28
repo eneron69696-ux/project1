@@ -1,0 +1,7 @@
+2 6
+Aurora 500 Riga oil
+Orion 700 Odessa coal
+Vega 300 Tallinn wood
+Sirius 900 Klaipeda grain
+Neptun 400 Riga cars
+Atlas 600 Gdansk sand
