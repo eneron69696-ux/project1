@@ -34,10 +34,14 @@ void testAssign(const Fraction& b) {
 Fraction c;
 c = b;
 cout << "c = " << c << endl;
-c += b; cout << "c += b: " << c << endl;
-c -= b; cout << "c -= b: " << c << endl;
-c *= b; cout << "c *= b: " << c << endl;
-c /= b; cout << "c /= b: " << c << endl;
+c += b; 
+    cout << "c += b: " << c << endl;
+c -= b;
+       cout << "c -= b: " << c << endl;
+c *= b; 
+    cout << "c *= b: " << c << endl;
+c /= b; 
+      cout << "c /= b: " << c << endl;
 }
 
 int main() {
@@ -49,10 +53,10 @@ cout << "2/-4 = " << Fraction(2, -4) << endl;
     if (!(cin >> a >> b)) throw FractionError("Wrong input");
     cout << "a = " << a << ", b = " << b << endl;
 
-    testArithmetic(a, b);
-    testCompare(a, b);
-    testUnary(a);
-    testAssign(b);
+    testArithmetic(a, b);  //вывод + - * \ +2 для двух дробей
+    testCompare(a, b);  // сравнение двух дробей
+    testUnary(a);   // унарные операторы и -- ++ уменш или увел числа
+    testAssign(b);   //проверяет присваивание
 
     Fraction bad(1, 0);
 }
